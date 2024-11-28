@@ -2,6 +2,8 @@ import requests
 from bs4 import BeautifulSoup
 import logging
 
+import utils.transport
+import utils.session
     """Logging all to files"""
 def setup_logging():
     """Setup logging  configuration , read logs."""
